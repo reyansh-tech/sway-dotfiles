@@ -1,0 +1,47 @@
+* {
+    font-family: "Adwaita Sans", sans-serif;
+    font-size: 13px;
+    background-image: none;
+}
+
+window {
+    background-color: rgba(23, 23, 25, 0.88);
+}
+
+button {
+    color: #E8E4E1;
+    background-color: #222126;
+    border: 1px solid #2B272B;
+    border-radius: 6px;
+    margin: 8px;
+    padding: 16px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+}
+
+button:focus, button:active, button:hover {
+    background-color: #2B272B;
+    border-color: #D9825B;
+    outline-style: none;
+}
+
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"));
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"));
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"));
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"));
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"));
+}

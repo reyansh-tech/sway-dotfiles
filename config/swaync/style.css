@@ -1,0 +1,82 @@
+* {
+    font-family: "Adwaita Sans", sans-serif;
+    font-size: 13px;
+}
+
+.control-center {
+    background: rgba(23, 23, 25, 0.95);
+    border: 1px solid #2B272B;
+    border-radius: 6px;
+    color: #E8E4E1;
+    padding: 8px;
+}
+
+.widget-title {
+    color: #E8E4E1;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 4px 6px 8px 6px;
+}
+
+.widget-title > button {
+    background: #222126;
+    color: #AAA3A0;
+    border: 1px solid #2B272B;
+    border-radius: 4px;
+    padding: 4px 10px;
+}
+
+.widget-title > button:hover {
+    background: #2B272B;
+    color: #E8E4E1;
+}
+
+.widget-dnd {
+    background: #222126;
+    border: 1px solid #2B272B;
+    border-radius: 4px;
+    padding: 6px 10px;
+    margin: 0 6px 8px 6px;
+    color: #E8E4E1;
+}
+
+.widget-dnd > switch {
+    background: #2B272B;
+    border-radius: 4px;
+}
+
+.widget-dnd > switch:checked {
+    background: #D9825B;
+}
+
+.notification-row {
+    outline: none;
+}
+
+.notification {
+    background: #222126;
+    border: 1px solid #2B272B;
+    border-radius: 6px;
+    margin: 4px 6px;
+    padding: 8px;
+}
+
+.notification-content .summary {
+    color: #E8E4E1;
+    font-weight: 600;
+}
+
+.notification-content .body {
+    color: #AAA3A0;
+}
+
+.close-button {
+    background: #2B272B;
+    color: #E8E4E1;
+    border-radius: 4px;
+}
+
+.close-button:hover {
+    background: #C98E9C;
+    color: #171719;
+}

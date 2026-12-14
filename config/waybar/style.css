@@ -1,0 +1,75 @@
+* {
+    font-family: "Adwaita Sans", "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 12px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: rgba(23, 23, 25, 0.92);
+    color: #E8E4E1;
+    border-bottom: 1px solid #2B272B;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #AAA3A0;
+    background-color: transparent;
+}
+
+#workspaces button.focused {
+    color: #E8E4E1;
+    background-color: #222126;
+    border-bottom: 2px solid #D9825B;
+}
+
+#workspaces button.urgent {
+    color: #C98E9C;
+}
+
+#workspaces button:hover {
+    background-color: #2B272B;
+    color: #E8E4E1;
+}
+
+#mode {
+    padding: 0 8px;
+    color: #171719;
+    background-color: #D9825B;
+}
+
+#window {
+    padding: 0 10px;
+    color: #AAA3A0;
+}
+
+#clock {
+    padding: 0 10px;
+    color: #E8E4E1;
+    font-weight: 500;
+}
+
+#pulseaudio,
+#network,
+#bluetooth,
+#battery,
+#custom-notification,
+#tray {
+    padding: 0 8px;
+    color: #E8E4E1;
+}
+
+#pulseaudio.muted,
+#network.disconnected,
+#bluetooth.disabled {
+    color: #AAA3A0;
+}
+
+#battery.warning:not(.charging) {
+    color: #D9825B;
+}
+
+#battery.critical:not(.charging) {
+    color: #C98E9C;
+}

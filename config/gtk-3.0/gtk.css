@@ -1,0 +1,15 @@
+/* Subtle dark refinements for Thunar & GTK3 */
+.thunar toolbar {
+    background-color: #222126;
+    border-bottom: 1px solid #2B272B;
+}
+
+.thunar .sidebar {
+    background-color: #171719;
+    border-right: 1px solid #2B272B;
+}
+
+.thunar .sidebar row:selected {
+    background-color: #2B272B;
+    color: #E8E4E1;
+}

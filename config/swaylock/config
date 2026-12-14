@@ -1,0 +1,17 @@
+image=~/Pictures/Wallpapers/current
+scaling=fill
+ignore-empty-password
+show-failed-attempts
+indicator-radius=80
+indicator-thickness=5
+inside-color=171719cc
+ring-color=2b272bff
+key-hl-color=d9825bff
+bs-hl-color=c98e9cff
+ring-ver-color=d9825bff
+inside-ver-color=222126cc
+ring-wrong-color=c98e9cff
+inside-wrong-color=222126cc
+text-color=e8e4e1ff
+line-color=00000000
+separator-color=00000000
